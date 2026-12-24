@@ -1,0 +1,16 @@
+rtl/pipeline_pkg.sv
+rtl/PC.sv
+rtl/pc_plus_4.sv
+rtl/instr_mem.sv
+rtl/main_control_unit.sv
+rtl/alu_control.sv
+rtl/imm_gen.sv
+rtl/register_file.sv
+rtl/forwarding_unit.sv
+rtl/hazard_unit.sv
+rtl/alu.sv
+rtl/branch_comparator.sv
+rtl/branch_target_adder.sv
+rtl/data_mem.sv
+rtl/load_extend.sv
+rtl/pipelined_cpu.sv
